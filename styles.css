@@ -1,0 +1,140 @@
+/* 全体 */
+body {
+  margin: 0;
+  font-family: "Noto Sans JP", sans-serif;
+  line-height: 1.8;
+  color: #333;
+  background: #fafafa;
+}
+
+/* ナビゲーション */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  z-index: 1000;
+}
+.logo { font-weight: bold; }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a { color: #fff; text-decoration: none; }
+.nav-links a:hover { color: #ffcc00; }
+
+/* ヒーロー */
+.hero {
+  background: url("santoshi_chef.png") no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+}
+.hero .overlay {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+.hero h1 { font-size: 4rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.5rem; margin-bottom: 2rem; }
+.btn {
+  padding: 0.8rem 2rem;
+  background: #ff6f00;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+}
+.btn:hover { background: #e65c00; }
+
+/* セクション */
+.section {
+  padding: 5rem 10%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.alt-bg { background: #f0f0f0; }
+
+/* 横並び2カラム */
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  text-align: left;
+}
+.two-column img { width: 100%; border-radius: 10px; }
+
+/* グリッドカード */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  text-align: center;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+}
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.card h3 { margin: 1rem 0 0.5rem; }
+.card p { padding: 0 1rem 1.5rem; }
+
+/* フッター */
+footer {
+  background: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 2rem;
+}
+/* ヒーローヘッダー */
+.hero {
+  background: url("A_high-resolution_digital_photograph_captures_a_be.png") no-repeat center center/cover;
+  height: 80vh;            /* 高さ */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+/* 背景に半透明の黒をかぶせて文字を見やすくする */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+}
